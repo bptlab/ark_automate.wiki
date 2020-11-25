@@ -3,6 +3,5 @@
 ## Architecture
 
 # Long term Vision until 2025
-- $250 billion funding
 ## Features
 ## Architecture
