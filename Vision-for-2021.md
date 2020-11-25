@@ -16,3 +16,5 @@ This incldues:
     - providing files via cockpit
     - receiving a todo list created by the bots where bots need help
     - simple statistics in cockpit including failure rate and run rate
+
+If you are interested in our 5-year vision, please contact us via GitHub. Our vision with architecture and limits is stored on [HackMD](https://hackmd.io/@toUukITjSM6oWi52UMDSkA/Bk4kOnoqw).
