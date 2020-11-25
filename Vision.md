@@ -4,4 +4,4 @@
 
 # Long term Vision until 2025
 ## Features
-## Architecture
+## planned Architecture
