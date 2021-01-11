@@ -32,7 +32,8 @@ The Scrum Master is inviting everyone. The goal is to reflect on the last sprint
 
 All the relevant scrum artefacts are stored here in this GitHub project. 
 * The current product increment can be found on the master branch. It is updated before every sprint review. 
-* The product backlog and the sprint backlog can be found in the "Projects" tab under "Kanban Board". 
+* The product backlog and the sprint backlog can be found in the "Projects" tab under "Kanban Board". To estimate of the user stories the team uses story points (SP). One story point equals 4 work hours for one team member. Moreover for every user story the definition of done is defined under the point "Conditions of satisfaction". 
+
 
 
 
