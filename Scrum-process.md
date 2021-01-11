@@ -29,10 +29,16 @@ It takes place between the sprint review and the sprint planning. It should not 
 The Scrum Master is inviting everyone. The goal is to reflect on the last sprint and find ways to improve the scrum process as well as the way the team works together. The Scrum Master informs Maximilian about any changes to the process and updates this wiki.
 
 ### Artefacts
-
 All the relevant scrum artefacts are stored here in this GitHub project. 
+
+**Product Increment:**
 * The current product increment can be found on the master branch. It is updated before every sprint review. 
-* The product backlog and the sprint backlog can be found in the "Projects" tab under "Kanban Board". To estimate of the user stories the team uses story points (SP). One story point equals 4 work hours for one team member. Moreover for every user story the definition of done is defined under the point "Conditions of satisfaction". 
+
+**Product Backlog & Sprint Backlog:**
+* can be found in the "Projects" tab under "Kanban Board". 
+* To estimate of the user stories the team uses story points (SP). One story point equals 4 work hours for one team member. 
+* For every user story the definition of done is defined under the point "Conditions of satisfaction".
+* New ideas for user stories can be send to the product owner directly or an issue can be created in the column "User Story Ideas / Bug Reporting" 
 
 
 
