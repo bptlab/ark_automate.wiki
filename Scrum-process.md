@@ -10,7 +10,10 @@
 **1. Daily Scrum:**
 Limited to 15 min the daily scrum takes place monday morning at 9am and wednesday morning at 9am in MS Teams.
 Only the core team is participating including Maximilian.
-The structure the team agreed on is _tbd_.
+The structure the team agreed on is that every team member shortly answers the following three questions:
+* What did I do yesterday that helped the Development Team achieve the sprint goal?
+* What will I do today to help the Development Team achieve the sprint goal?
+* Do I see any obstacle that will prevent me or the Development Team from achieving the Sprint Goal?
 
 **2. Sprint Planning:**
 It usually takes place at the first day of the new sprint. It should never exceed 4 hours.
