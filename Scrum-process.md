@@ -30,6 +30,9 @@ The Scrum Master is inviting everyone. The goal is to reflect on the last sprint
 
 ### Artefacts
 
+All the relevant scrum artefacts are stored here in this GitHub project. 
+* The current product increment can be found on the master branch. It is updated before every sprint review. 
+* The product backlog and the sprint backlog can be found in the "Projects" tab under "Kanban Board". 
 
 
 
