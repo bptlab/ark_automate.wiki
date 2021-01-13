@@ -18,7 +18,7 @@ On the top level there are only two folders next to the package.json the puplic 
 Let's focus on the src folder. On the highest level the relevant file is the **index.js**. Here our single page react application gets rendered. Also there are many folders on the highest level within the src folder:
 * **api/**: Api call related functions.
 * **assets/**:  Images, fonts and other static files.
-* **components/**: Stateful and stateless components. On the highest level the relevant file is the App.js. It is the one component that is being rendered in the end and that includes all the other components. In general the test and css file for a component are saved together with the component in one folder that contains just these files. If multiple test files are needed to test one component then put all the test files in one __tests__ folder next to the component.  
+* **components/**: Stateful and stateless components. On the highest level the relevant file is the App.js. It is the one component that is being rendered in the end and that includes all the other components. In general the test and css file for a component are saved together with the component in one folder that contains just these files. If multiple test files are needed to test one component then put all the test files in one tests folder next to the component.  
 The components aren't structured regarding stateful/stateless characteristics but rather according to the three subfolders:
      * **content/**: All the key components that actually create the webpages content.
      * **layout/**: General layout components that can be used in content components (e.g. special Button).
