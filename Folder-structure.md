@@ -14,12 +14,11 @@ Each router forwards the corresponding http request to an appropriate controller
 * **utils/**: Helper functions.
 
 ## client:
-The basic structure is explained [here](https://dev.to/pcofilada/simple-react-folder-structure-31lj).
 On the top level there are only two folders next to the package.json the puplic folder and the src folder. 
 Let's focus on the src folder. On the highest level the relevant file is the **index.js**. Here our single page react application gets rendered. Also there are many folders on the highest level within the src folder:
 * **api/**: Api call related functions.
 * **assets/**:  Images, fonts and other static files.
-* **components/**: Stateful and stateless components. On the highest level the relevant file is the App.js. It is the one component that is being rendered in the end and that includes all the other components. The components aren't structured regarding stateful/stateless but rather according to the three subfolders:
+* **components/**: Stateful and stateless components. On the highest level the relevant file is the App.js. It is the one component that is being rendered in the end and that includes all the other components. In general the test and css file for a component is saved together with the component in one folder that contains just these files. The components aren't structured regarding stateful/stateless but rather according to the three subfolders:
      * **content/**: All the key components that actually create the webpages content.
      * **layout/**: General layout components that can be used in content components (e.g. special Button).
      * **pages/**: Components that represent a specific webpage.
@@ -28,3 +27,10 @@ Let's focus on the src folder. On the highest level the relevant file is the **i
 * **hoc/**: React higher order components (Wrapper functions that take components as input and alter the component in a sepcific way)
 * **store/**: State management with redux. Two subfolders for actions and reducers.
 * **utils/**: Helper functions.
+
+# Naming conventions
+* All components are saved as .jsx files (excluding index.js and App.js)
+* All non-component JavaScript files are saved as .js 
+* Component names are written in _PascalCase_
+* Non-component JavaScript files are written in _camelCase_
+* The folders that directly wrap the component and it's test and css files are also written in _PascalCase_ and have the same Name as the wrapped component.
