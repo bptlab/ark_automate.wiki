@@ -25,7 +25,7 @@ The core team is participating as well as important Stakeholders like Prof. Wesk
 First, the Product Owner presents which stories of the backlog were done and the Development Team shows the product increment and explains what went well and what challenges they faced. Second, the stakeholders give feedback on the product increment and give valuable input for the next sprint.
 
 **4. Sprint Retrospective:**
-It takes place between the sprint review and the sprint planning. It should not exceed 1.5 hours. Only the core team is participating.
+It takes place directly 0.5 hours after the sprint review. It should not exceed 1.5 hours. Only the core team is participating.
 The Scrum Master is inviting everyone. The goal is to reflect on the last sprint and find ways to improve the scrum process as well as the way the team works together. The Scrum Master informs Maximilian about any changes to the process and updates this wiki.
 
 ### Artefacts
