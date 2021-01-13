@@ -11,5 +11,17 @@ Each router forwards the corresponding http request to an appropriate controller
 The utils folder contains general helper functions.
 
 ## client:
-
-The basic structure is explained [here](https://dev.to/pcofilada/simple-react-folder-structure-31lj)
+The basic structure is explained [here](https://dev.to/pcofilada/simple-react-folder-structure-31lj).
+On the top level there are only two folders next to the package.json the puplic folder and the src folder. 
+Let's focus on the src folder. On the highest level the relevant file is the **index.js**. Here our single page react application gets rendered. Also there are many folders on the highest level within the src folder:
+* **api/**: Api call related functions.
+* **assets/**:  Images, fonts and other static files.
+* **components/**: Stateful and stateless components. On the highest level the relevant file is the App.js. It is the one component that is being rendered in the end and that includes all the other components. The components aren't structured regarding stateful/stateless but rather according to the three subfolders:
+     * **content/**: All the key components that actually create the webpages content.
+     * **layout/**: General layout components that can be used in content components (e.g. special Button).
+     * **pages/**: Components that represent a specific webpage.
+* **config/**: Config files.
+* **context/**: React context components (Context provides a way to pass data through the component tree without having to pass props down manually at every level).
+* **hoc/**: React higher order components (Wrapper functions that take components as input and alter the component in a sepcific way)
+* **store/**: State management with redux. Two subfolders for actions and reducers.
+* **utils/**: Helper functions.
