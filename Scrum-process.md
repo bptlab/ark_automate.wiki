@@ -17,7 +17,7 @@ The structure the team agreed on is that every team member shortly answers the f
 
 **2. Sprint Planning:**
 It usually takes place at the first day of the new sprint. It should never exceed 4 hours.
-Only the core team is participating including Maximilian. The Scrum Master is inviting everyone. The goal is to define a sprint backlog and a sprint goal as well as the responsibilities for the different issues.
+Only the core team is participating including Maximilian. The Scrum Master is inviting everyone. The goal is to define a sprint backlog and a sprint goal as well as the responsibilities for the different issues. We estimate the effort of the stories using Planning Poker. We decided to use the Fibonacci scale at the beginning of the 6th sprint. One story point corresponds to 2 man-hours.
 
 **3. Sprint Review:**
 It usually takes place at the last day of the sprint. It takes about 1 hour. 
@@ -36,11 +36,5 @@ All the relevant scrum artefacts are stored here in this GitHub project.
 
 **Product Backlog & Sprint Backlog:**
 * Can be found in the "Projects" tab under "Kanban Board". 
-* To estimate of the user stories the team uses story points (SP). One story point equals 4 work hours for one team member. 
 * For every user story the definition of done is defined under the point "Conditions of satisfaction".
 * New ideas for user stories can be send to the product owner directly or an issue can be created in the column "User Story Ideas / Bug Reporting" 
-
-
-
-
-
