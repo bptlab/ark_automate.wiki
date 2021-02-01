@@ -41,7 +41,9 @@ Please use camelCase for the naming.
     {
       "generalAttributes": {
         "name": "exampleName",
-        "id": "exampleID"
+        "id": "exampleID",
+        "predecessorIds": ["randomId"],
+        "successorIds": ["randomId"]
       },
       "rpaAttributes": {
         "application": "e.g. Excel.Files",
@@ -60,50 +62,7 @@ Please use camelCase for the naming.
         ],
         "outputVariable": ""
       },
-      "bpmnAttributes": {
-        "type": "ActivityExample",
-        "position": {
-          "x": "dsfw",
-          "y": "sfsdc"
-        },
-        "predecessorId": "Id",
-        "designProperties": {
-          "color": "exampleColor",
-          "borderColor": "exampleColor"
-        }
-      },
-      "otherModelAttributes": {
-        "type": "ActivityExample",
-        "position": {
-          "x": "dsfw",
-          "y": "sfsdc"
-        },
-        "predecessorId": "Id"
-      }
-    },
-    {
-      "generalAttributes": {
-        "Name": "exampleGateway",
-        "Id": "exampleID"
-      },
-      "rpaAttributes": {},
-      "bpmnAttributes": {
-        "type": "GatewayExample",
-        "position": {
-          "x": "dsfw",
-          "y": "sfsdc"
-        },
-        "predecessorId": "Id",
-        "designProperties": {
-          "color": "exampleColor",
-          "borderColor": "exampleColor"
-        },
-        "input": "testVar",
-        "cases": {
-          "value1": "way1Id",
-          "value2": "way2Id"
-        }
-      },
+      "bpmnAttributes": {},
       "otherModelAttributes": {}
     }
   ]
