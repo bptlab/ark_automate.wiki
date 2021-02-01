@@ -145,3 +145,25 @@ _* the position is calculated using the top left corner as x=0 and y=0 _
     "inputDecidingOutgoingFlow": "testVar"
   }
 ```
+**Flow:**
+```
+  "bpmnAttributes": {
+    "type": "Flow",
+    "sourceRef": "Gateway_1c81fku",
+    "targetRef": "Activity_0t79n0s",
+    "waypoints": [
+      {
+        "x": "580",
+        "y": "355"
+      },
+      {
+        "x": "580",
+        "y": "440"
+      },
+      {
+        "x": "660",
+        "y": "440"
+      }
+    ]
+  }
+```
