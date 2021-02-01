@@ -27,8 +27,8 @@ Please use camelCase for the naming.
 ## Code example
 ### SSoT high level:
 **Notes:**
-_* "otherModelAttributes" is just a placeholder for other modeling interfaces we might add in the future. Next to bpmn modeling interfaces like e.g. flowcharts could be easily integrated in this architecture of the SSoT._
-_* the position is calculated using the top left corner as x=0 and y=0 _
+* "otherModelAttributes" is just a placeholder for other modeling interfaces we might add in the future. Next to bpmn modeling interfaces like e.g. flowcharts could be easily integrated in this architecture of the SSoT._
+* the position is calculated using the top left corner as x=0 and y=0 _
 
 ```
 {
