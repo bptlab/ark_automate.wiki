@@ -18,9 +18,8 @@ In this object you find all the information that is relevant for the element ind
 In this object you find all the information that is relevant if the element is an rpaActivity (e.g. application, task, parameters...). Therefore this object can be empty if we have an element that is necessary for the modeling aspect but is not an rpaActivity (e.g. start event in bpmn).
 * **"bpmnAttributes":**
 In this object you find all the information that is relevant for the element in the bpmn model (e.g. type, position, ...). Therefore this object is never empty.
-<details><summary>Conventions
-</summary><p>
-</p></details>
+## Conventions
+Please use camelCase to for the naming.
 <details><summary>Code example
 </summary><p>
 </p></details>
