@@ -1,6 +1,6 @@
 ## What do we need a SSoT for?
 The goal of ark is to have multiple interfaces altering/showing the same robot. For each robot there will be a properties panel to change attributes, a view of the current .robot code and possibly multiple modeling interfaces (in the beginning just bpmn). 
-The user selects the modeling language he/she prefers and starts modeling the the robots behavior. At the same time the person can view/change the .robot code of the bot and/or update attributes via the property panel. 
+The user selects the modeling language he/she prefers and starts modeling the robots behavior. At the same time the user can view/change the .robot code of the bot and/or update attributes via the property panel. 
 In order to achieve that we need a single-source-of-truth(SSoT) for each robot. In the SSoT all necessary information are saved so that changes can be automatically applied to every interface. 
 
 ## How is the SSoT going to be included in the product?
