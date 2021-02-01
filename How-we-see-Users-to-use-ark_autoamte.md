@@ -6,11 +6,11 @@ In the following document, we state how Ark_automate is supposed to be used and 
 </summary><p>
 
 **Customer view**
-// TODO by Lukas
+Using Ark_automate users can automate business or everyday processes by simply sketching the steps of their process. By using simple flowcharts or powerful BPMN in their process outlines, users can create small software solutions using RPA that finish their tasks much faster and more reliably.
 
 
 **Technical view**
-> Using Ark_automate users can build their own digital coworker by visualizing business or everyday processes and automating these using robotic process automation (RPA). The digital coworkers request files or help whilst working on their own tasks which have been taught to them through the multiple modeling notations available.
+> Using Ark_automate users can build their own digital coworkers by visualizing business or everyday processes and automating these using robotic process automation (RPA). The digital coworkers request files or help whilst working on their own tasks which have been taught to them through the multiple modeling notations available.
 </p></details>
 
 ### Individual steps that occur when interacting with our software
