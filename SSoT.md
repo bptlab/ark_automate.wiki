@@ -11,21 +11,21 @@
 ```
 {
   "robotMetadata": {
-    "RobotName": "exampleRobot",
-    "RobotCreator": "Max Mustermann",
-    "RobotCollaborators": ["John Doe", "Random Person"],
-    "StarterId": "exampleID"
+    "robotName": "exampleRobot",
+    "robotCreator": "Max Mustermann",
+    "robotCollaborators": ["John Doe", "Random Person"],
+    "starterId": "exampleID"
   },
   "elements": [
     {
       "generalAttributes": {
-        "Name": "exampleName",
-        "Id": "exampleID"
+        "name": "exampleName",
+        "id": "exampleID"
       },
       "rpaAttributes": {
-        "Application": "e.g. Excel.Files",
-        "Task": "e.g. Open Workbook",
-        "Parameters": [
+        "application": "e.g. Excel.Files",
+        "task": "e.g. Open Workbook",
+        "parameters": [
           {
             "name": "Filename",
             "value": "example.xlsx",
@@ -37,27 +37,27 @@
             "requireUserInput": true
           }
         ],
-        "OutputVariable": ""
+        "outputVariable": ""
       },
       "bpmnAttributes": {
-        "Type": "ActivityExample",
-        "Position": {
+        "type": "ActivityExample",
+        "position": {
           "x": "dsfw",
           "y": "sfsdc"
         },
-        "PredecessorId": "Id",
-        "DesignProperties": {
-          "Color": "exampleColor",
-          "BorderColor": "exampleColor"
+        "predecessorId": "Id",
+        "designProperties": {
+          "color": "exampleColor",
+          "borderColor": "exampleColor"
         }
       },
       "otherModelAttributes": {
-        "Type": "ActivityExample",
-        "Position": {
+        "type": "ActivityExample",
+        "position": {
           "x": "dsfw",
           "y": "sfsdc"
         },
-        "PredecessorId": "Id"
+        "predecessorId": "Id"
       }
     },
     {
@@ -67,15 +67,15 @@
       },
       "rpaAttributes": {},
       "bpmnAttributes": {
-        "Type": "GatewayExample",
-        "Position": {
+        "type": "GatewayExample",
+        "position": {
           "x": "dsfw",
           "y": "sfsdc"
         },
-        "PredecessorId": "Id",
-        "DesignProperties": {
-          "Color": "exampleColor",
-          "BorderColor": "exampleColor"
+        "predecessorId": "Id",
+        "designProperties": {
+          "color": "exampleColor",
+          "borderColor": "exampleColor"
         },
         "input": "testVar",
         "cases": {
