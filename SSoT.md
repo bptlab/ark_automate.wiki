@@ -21,7 +21,7 @@ In this object you find all the information that is relevant if the element is a
 * **"bpmnAttributes":**
 In this object you find all the information that is relevant for the element in the bpmn model (e.g. type, position, ...). Therefore this object is never empty.
 ## Conventions
-Please use camelCase to for the naming.
+Please use camelCase for the naming.
 ## Code example
 ```
 {
