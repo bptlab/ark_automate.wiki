@@ -4,7 +4,7 @@ In order to achieve that we need a single-source-of-truth(SSoT) for each robot. 
 
 ### How is the SSoT going to be included in the product?
 The SSoT itself will be stored on the server side of the product. It will support multiple use cases shown in the following image:
-![](C:\Users\daniel\OneDrive\Bildung\Hasso Plattner Institut\Semester 5 HPI\BachelorProjekt\SSoT\Screenshot_SSoT.png)
+![2021 SSoT](https://imgur.com/9txhTvI)
 
 ### How does the SSoT look like?
 <details><summary>Structure explained
