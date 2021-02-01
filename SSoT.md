@@ -1,6 +1,6 @@
 ### How does the SSoT look like?
 <details><summary>Code example
-</summary>
+</summary><p>
 ```
 {
   "robotMetadata": {
@@ -81,4 +81,4 @@
   ]
 }
 ```
-</details>
+</p></details>
