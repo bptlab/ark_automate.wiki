@@ -1,7 +1,7 @@
 # Welcome to the ark_automate wiki!
-Ark_automate is an open-source RPA tool which uses several modeling languages to create bots.
+Ark_automate is an open-source RPA tool that uses several modeling languages to create bots.
 
-in our Wiki you can find the following:
+In our Wiki you can find the following:
 - our [vision](https://github.com/bptlab/ark_automate/wiki/Vision-for-2021) for this project
 - the [architecture](https://github.com/bptlab/ark_automate/wiki/Architecture-in-2021) we are implementing
 - information regarding [the structure](https://github.com/bptlab/ark_automate/wiki/Folder-structure) of this project
