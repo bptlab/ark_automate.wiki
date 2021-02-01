@@ -1,4 +1,4 @@
-### What do we need a SSoT for?
+![]([Imgur](https://i.imgur.com/w19SX6r.png))### What do we need a SSoT for?
 The goal of ark is to have multiple interfaces altering/showing the same robot. For each robot there will be a BpmnModeling-Interface, a properties panel to change attributes, a view of the current .robot code and possibly many more modeling interfaces supporting other modeling languages. 
 In order to achieve that we need a single-source-of-truth(SSoT) for each robot. In the SSoT all necessary information are saved so that changes can be automatically applied to every interface. 
 
