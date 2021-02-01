@@ -1,7 +1,8 @@
 ### How does the SSoT look like?
 <details><summary>Code example
 </summary>
-```{
+```
+{
   "robotMetadata": {
     "RobotName": "exampleRobot",
     "RobotCreator": "Max Mustermann",
