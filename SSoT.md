@@ -25,11 +25,11 @@ In this object you find all the information that is relevant for the element in 
 ## Conventions
 Please use camelCase for the naming.
 ## Code example
-### SSoT high level:
 **Notes:**
 * "otherModelAttributes" is just a placeholder for other modeling interfaces we might add in the future (e.g. flowcharts).
 * the position of elements is calculated using the top left corner as x=0 and y=0 _
 
+### SSoT high level:
 ```
 {
   "robotMetadata": {
