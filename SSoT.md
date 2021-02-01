@@ -1,4 +1,9 @@
+### What do we need a SSoT for?
+
 ### How does the SSoT look like?
+<details><summary>Structure explained
+</summary><p>
+</p></details>
 <details><summary>Code example
 </summary><p>
 </p></details>
