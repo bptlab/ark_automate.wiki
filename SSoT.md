@@ -7,6 +7,8 @@ The SSoT itself will be stored on the server side of the product. It will suppor
 ![SSoT](https://i.imgur.com/w19SX6r.png)
 
 ## How does the SSoT look like?
+
+The SSoT is a JSON File consisting of:
 ### 1. robotMetadata
 Here all the general information regarding the robot are being stored. These information are true regardless of the interface.
 ### 2. elements
