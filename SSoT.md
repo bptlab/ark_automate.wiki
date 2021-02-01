@@ -7,8 +7,6 @@ The SSoT itself will be stored on the server side of the product. It will suppor
 ![SSoT](https://i.imgur.com/w19SX6r.png)
 
 ### How does the SSoT look like?
-<details><summary>Structure explained
-</summary><p>
 ## 1. robotMetadata
 Here all the general information regarding the robot are being stored. These information are true regardless of the interface.
 ## 2. elements
@@ -20,7 +18,6 @@ In this object you find all the information that is relevant for the element ind
 In this object you find all the information that is relevant if the element is an rpaActivity (e.g. application, task, parameters...). Therefore this object can be empty if we have an element that is necessary for the modeling aspect but is not an rpaActivity (e.g. start event in bpmn).
 # "bpmnAttributes":
 In this object you find all the information that is relevant for the element in the bpmn model (e.g. type, position, ...). Therefore this object is never empty.
-</p></details>
 <details><summary>Conventions
 </summary><p>
 </p></details>
