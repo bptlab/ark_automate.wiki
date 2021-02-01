@@ -4,7 +4,8 @@ In order to achieve that we need a single-source-of-truth(SSoT) for each robot. 
 
 ## How is the SSoT going to be included in the product?
 The SSoT itself will be stored on the server side of the product. It will support multiple use cases shown in the following image:
-![SSoT](https://i.imgur.com/w19SX6r.png)
+![SSoT in product](https://i.imgur.com/jViSHTQ.png)
+With a change of one of the interfaces on the client side (e.g. type in a new name in the side panel) the new data will be send to the SSoT via HTTP and the SSoT on the server side will be updated. Once the SSoT gets updated all the other interfaces update accordingly as they are dependend on the SSoT data.
 
 ## How does the SSoT look like?
 
