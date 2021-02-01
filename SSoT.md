@@ -12,11 +12,11 @@ Here all the general information regarding the robot are being stored. These inf
 ### 2. elements
 Here all the Elements are being stored. One Element can have multiple representations (e.g. a RPA activity, a BPMN activity, a Flowchart activity...).
 Right now the SSoT has three objects stored for each element: "generalAttributes", "rpaAttributes" and "bpmnAttributes".
-### "generalAttributes":
+**"generalAttributes":**
 In this object you find all the information that is relevant for the element independently of the interface (e.g. name). Therefore this object is never empty.
-# "rpaAttributes":
+**"rpaAttributes":**
 In this object you find all the information that is relevant if the element is an rpaActivity (e.g. application, task, parameters...). Therefore this object can be empty if we have an element that is necessary for the modeling aspect but is not an rpaActivity (e.g. start event in bpmn).
-# "bpmnAttributes":
+**"bpmnAttributes":**
 In this object you find all the information that is relevant for the element in the bpmn model (e.g. type, position, ...). Therefore this object is never empty.
 <details><summary>Conventions
 </summary><p>
