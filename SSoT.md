@@ -1,18 +1,18 @@
-### What do we need a SSoT for?
+## What do we need a SSoT for?
 The goal of ark is to have multiple interfaces altering/showing the same robot. For each robot there will be a BpmnModeling-Interface, a properties panel to change attributes, a view of the current .robot code and possibly many more modeling interfaces supporting other modeling languages. 
 In order to achieve that we need a single-source-of-truth(SSoT) for each robot. In the SSoT all necessary information are saved so that changes can be automatically applied to every interface. 
 
-### How is the SSoT going to be included in the product?
+## How is the SSoT going to be included in the product?
 The SSoT itself will be stored on the server side of the product. It will support multiple use cases shown in the following image:
 ![SSoT](https://i.imgur.com/w19SX6r.png)
 
-### How does the SSoT look like?
-## 1. robotMetadata
+## How does the SSoT look like?
+### 1. robotMetadata
 Here all the general information regarding the robot are being stored. These information are true regardless of the interface.
-## 2. elements
+### 2. elements
 Here all the Elements are being stored. One Element can have multiple representations (e.g. a RPA activity, a BPMN activity, a Flowchart activity...).
 Right now the SSoT has three objects stored for each element: "generalAttributes", "rpaAttributes" and "bpmnAttributes".
-# "generalAttributes":
+### "generalAttributes":
 In this object you find all the information that is relevant for the element independently of the interface (e.g. name). Therefore this object is never empty.
 # "rpaAttributes":
 In this object you find all the information that is relevant if the element is an rpaActivity (e.g. application, task, parameters...). Therefore this object can be empty if we have an element that is necessary for the modeling aspect but is not an rpaActivity (e.g. start event in bpmn).
