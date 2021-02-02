@@ -7,7 +7,7 @@ This incldues:
     - only single user accounts, no organisations 
 - **different front-ends** to create bot flows
     - BPMN-editor (`bpmn.js`)
-    - code-editor as single source of truth
+    - code-editor (edit `.robot`-code)
     - (if possible one more frontend-editor)
 - many applications are supported with **RPA tasks**, only a few tasks work via an **API**
 - created bots are **running locally**; for this purpose we provide an Ark Automate **local client**
