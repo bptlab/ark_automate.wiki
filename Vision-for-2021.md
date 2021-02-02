@@ -1,6 +1,6 @@
 # Vision for this project until summer 2021
 
-Until summer 2021 we want to impelement a **first working web-app** for our use case.
+Until summer 2021 we want to implement a **first working web-app** for our use case.
 This incldues:
 - **user management**
     - confortable user log-in
