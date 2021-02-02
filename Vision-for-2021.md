@@ -17,4 +17,4 @@ This incldues:
     - ... by using an API (especially for external companies)
 
 
-If you are interested in our 5-year vision, please contact us via GitHub. Our vision with architecture and limits is stored on [HackMD](https://hackmd.io/@toUukITjSM6oWi52UMDSkA/Bk4kOnoqw).
+If you are interested in our 5-year vision, please contact us via [mail](mailto:BP2020MW1-intern@hpi.de). Our vision with architecture and limits is stored on [HackMD](https://hackmd.io/@toUukITjSM6oWi52UMDSkA/Bk4kOnoqw).
