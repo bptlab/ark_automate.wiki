@@ -17,5 +17,5 @@ This incldues:
     - ... by using an API (especially for external companies)
 
 
-If you are interested in our 5-year vision, please contact us to get access to the File.  
+If you are interested in our 5-year vision, please contact us to get access to the file.  
 Our vision with architecture and limits is stored on [HackMD](https://hackmd.io/@toUukITjSM6oWi52UMDSkA/Bk4kOnoqw).
