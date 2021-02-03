@@ -104,6 +104,12 @@ Please use camelCase for the naming.
       "x": "312",
       "y": "312"
     },
+    "labelDimensions": {
+      "x": "312",
+      "y": "312",
+      "width": "36",
+      "height": "36"
+    },
     "size": {
       "width": "36",
       "height": "36"
@@ -148,7 +154,7 @@ Please use camelCase for the naming.
 **Flow:**
 ```
   "bpmnAttributes": {
-    "type": "Flow",
+    "type": "sequenceFlow",
     "sourceRef": "Gateway_1c81fku",
     "targetRef": "Activity_0t79n0s",
     "waypoints": [
