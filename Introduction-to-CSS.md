@@ -213,7 +213,7 @@ Basically every HTML-Component is wrapped by an AntD-Component. You can identify
 
 Therefore, whenever we add new frontend components, we use AntD components. So (with the exception of divs and other standard HTML tags) we should no longer use lowercase HTML tags in our code.
 
-```jsx=
+```jsx
 import React from 'react';
 import { Button } from 'antd';
 
@@ -247,7 +247,7 @@ For design inspiration, we recommend taking a look at the [layout documentation]
 - If the sum of col spans in a row are more than 24, then the overflowing col as a whole will start a new line arrangement.
 - You can align Elements in the Grid horizontally and vertically and add Gutter (kind of margin between the boxes) which should always be preferred to the traditional alignment using CSS!
 
-```jsx=
+```jsx
 import { Row, Col } from 'antd';
 
 ReactDOM.render(
@@ -270,7 +270,7 @@ ReactDOM.render(
 **AntD Space**  
 If you arrange several elements together in a container, you should use `space` between the elements. Space is also an AntD component that includes all the components that should be aligned with each other with horizontal and vertical spacing.
 
-```jsx=
+```jsx
 import { Button, Space } from 'antd';
 
 function SpaceDemo() {
@@ -290,7 +290,7 @@ By default `space` adds a distance in the horizontal and in the vertical. This c
 
 The size of the distance between the components can be changed with the size attribute (`size="small", size = "medium", size="large"`). It is also possible to specify the size of the space numerically. However, this is not recommended.
 
-```jsx=
+```jsx
 import { Button, Space } from 'antd';
 
 function SpaceDemo() {
