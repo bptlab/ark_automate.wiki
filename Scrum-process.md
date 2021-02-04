@@ -4,6 +4,7 @@
 - One sprint is usually three weeks long.
 - The teams core work time is monday (9am-3pm) and wednesday (9am-3pm)
 - Each member of the team works about 16 hours per week
+Update: Starting March 8, the team will work on the project four days a week. Monday-Wednesday will be the core work days that each team member will work. The fourth workday can be any of the days from Thursday through Sunday. 
 
 ### Meetings
 
