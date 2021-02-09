@@ -39,11 +39,13 @@ In the file we would include the style in the following way:
 
 ### Conventions
 
-- naming 
+- naming: 
 For the naming of classes and ids please use **hyphens** consistently.
 For example don't call the class ```buttonBackground``` and instead call it ```button-background```.
-- sizing
-Try to use only relative units (vw,vh,rem,%) to size elements and **not** absolut units (px)
+- sizing:
+Try to only use relative units (vw,vh,rem,%) to size elements and **not** absolut units (px)
+- coloring:
+Try to only use the predefined css variables of our color schema when coloring a component/element.
 
 ---
 
