@@ -5,7 +5,7 @@ In principle, before each use of CSS should be considered whether the use in the
 - **Changes of colors, font sizes and fonts:** Should be urgently avoided, since we always refer to the properties defined in the theme.
 - **Add spacing (padding):** Should be urgently avoided, as AntD's Space component should be used for this.
 
-### Basic rules for style information:
+### Basic rules:
 - we do **just use inline CSS with AntD componentes for 1-2 properties** -> all CSS code with more than two properties is outsourced to external files.
 - **global CSS properties** (which cannot be specified in the theme) are only written to `Index.css` to prevent several sources of global style
 - **local CSS properties** are written to a file next to the component where they occur and CSS modules are used for this purpose
