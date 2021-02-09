@@ -73,7 +73,7 @@ How to use this color schema:
 
 ### Font
 - Font-Settings:
-> font-family: 'Lato', sans-serif;
+* font-family: 'Lato', sans-serif;
 > font-style: normal;
 > font-display: swap;
 > font-weight: 400;
