@@ -77,6 +77,7 @@ Font-Settings:
 - font-style: normal;
 - font-display: swap;
 - font-weight: 400;
+
 Font-Size: 1rem
 
 ### Random
