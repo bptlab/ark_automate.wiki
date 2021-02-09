@@ -52,14 +52,14 @@ Try to only use the predefined css variables of our color schema when coloring a
 ## Corporate / Visual Identity
 
 ### Colors:
-color-primary: #00C2FF
-color-primary-inverted: #1C272B
-color-primary-inverted-2: #2F3C41
-color-primary-inverted-text: #FFFFFF
-color-background: #EFEFEF
-color-background-2: #FFFFFF
-color-background-text: #1D1D1F
-color-cta: #FF6B00
+- color-primary: #00C2FF
+- color-primary-inverted: #1C272B
+- color-primary-inverted-2: #2F3C41
+- color-primary-inverted-text: #FFFFFF
+- color-background: #EFEFEF
+- color-background-2: #FFFFFF
+- color-background-text: #1D1D1F
+- color-cta: #FF6B00
 
 How to use this color schema:
 - color-primary: Is the primary color of our brand. It is used for important elements (e.g headlines)
@@ -73,10 +73,10 @@ How to use this color schema:
 
 ### Font
 - Font-Settings:
-font-family: 'Lato', sans-serif;
-font-style: normal;
-font-display: swap;
-font-weight: 400;
+ - font-family: 'Lato', sans-serif;
+ - font-style: normal;
+ - font-display: swap;
+ - font-weight: 400;
 - Font-Size: 1rem
 
 ### Random
