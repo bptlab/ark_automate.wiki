@@ -72,12 +72,12 @@ How to use this color schema:
 - color-cta: Is the "call-to-action" color and thus is used for elements like buttons.
 
 ### Font
-- Font-Settings:
-* font-family: 'Lato', sans-serif;
-> font-style: normal;
-> font-display: swap;
-> font-weight: 400;
-- Font-Size: 1rem
+Font-Settings:
+- font-family: 'Lato', sans-serif;
+- font-style: normal;
+- font-display: swap;
+- font-weight: 400;
+Font-Size: 1rem
 
 ### Random
 - Border-Radius: 5px
