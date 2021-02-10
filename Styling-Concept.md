@@ -1,5 +1,5 @@
 # CSS Concept
-
+![](https://via.placeholder.com/15/f03c15/000000?text=+)
 ## Use of styles via CSS
 In principle, before each use of CSS should be considered whether the use in the planned place is absolutely necessary. Special caution with:
 - **Changes of colors, font sizes and fonts:** Should be urgently avoided, since we always refer to the properties defined in the theme.
@@ -68,7 +68,7 @@ color-cta: #FF6B00
 <divstyle="background-color:#FF6B00; color:#FF6B00">
 example
 </div>
-![test](https://via.placeholder.com/15/f03c15/000000?text=+)
+
 
 How to use this color schema:
 - color-primary: Is the primary color of our brand. It is used for important elements (e.g headlines)
