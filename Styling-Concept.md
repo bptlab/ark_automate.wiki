@@ -68,7 +68,7 @@ color-cta: #FF6B00
 <divstyle="background-color:#FF6B00; color:#FF6B00">
 example
 </div>
-- ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `#f03c15`
+![test](https://via.placeholder.com/15/f03c15/000000?text=+)
 
 How to use this color schema:
 - color-primary: Is the primary color of our brand. It is used for important elements (e.g headlines)
