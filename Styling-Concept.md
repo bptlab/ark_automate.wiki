@@ -64,7 +64,7 @@ color-background-2: #FFFFFF <span style="background-color:#FFFFFF; color:#FFFFFF
 
 color-background-text: #1D1D1F <span style="background-color:#1D1D1F; color:#1D1D1F">example</span>
 
-color-cta: #FF6B00 <div style="background-color:#FF6B00; color:#FF6B00" markdown="1">example</div>
+color-cta: #FF6B00 <h1 style="background-color:#FF6B00; color:#FF6B00" markdown="1">example</h1>
 
 How to use this color schema:
 - color-primary: Is the primary color of our brand. It is used for important elements (e.g headlines)
