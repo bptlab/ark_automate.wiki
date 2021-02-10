@@ -1,5 +1,5 @@
 # CSS Concept
-![](https://via.placeholder.com/15/f03c15/000000?text=+)
+
 ## Use of styles via CSS
 In principle, before each use of CSS should be considered whether the use in the planned place is absolutely necessary. Special caution with:
 - **Changes of colors, font sizes and fonts:** Should be urgently avoided, since we always refer to the properties defined in the theme.
@@ -65,9 +65,10 @@ color-background-2: #FFFFFF <span style="background-color:#FFFFFF; color:#FFFFFF
 color-background-text: #1D1D1F <span style="background-color:#1D1D1F; color:#1D1D1F">example</span>
 
 color-cta: #FF6B00 
-<divstyle="background-color:#FF6B00; color:#FF6B00">
+<div style="background-color:#FF6B00; color:#FF6B00">
 example
 </div>
+![](https://via.placeholder.com/15/f03c15/000000?text=+)
 
 
 How to use this color schema:
