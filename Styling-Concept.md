@@ -51,7 +51,9 @@ Try to use only relative units (vw,vh,rem,%) to size elements and **not** absolu
 
 ### Colors:
 
-![](https://via.placeholder.com/15/f03c15/000000?text=+)
+![](https://via.placeholder.com/15/00C2FF/000000?text=+) color-primary: #00C2FF
+![](https://via.placeholder.com/15/1C272B/000000?text=+) color-primary-inverted: #1C272B
+
 
 
 How to use this color schema:
