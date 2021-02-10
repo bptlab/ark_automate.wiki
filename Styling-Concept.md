@@ -52,14 +52,21 @@ Try to only use the predefined css variables of our color schema when coloring a
 ## Corporate / Visual Identity
 
 ### Colors:
-- color-primary: #00C2FF
-- color-primary-inverted: #1C272B
-- color-primary-inverted-2: #2F3C41
-- color-primary-inverted-text: #FFFFFF
-- color-background: #EFEFEF
-- color-background-2: #FFFFFF
-- color-background-text: #1D1D1F
-- color-cta: #FF6B00
+- color-primary: #00C2FF <span style="background-color:#00C2FF; color:#00C2FF">example</span>
+
+- color-primary-inverted: #1C272B <span style="background-color:#1C272B; color:#1C272B">example</span>
+
+- color-primary-inverted-2: #2F3C41 <span style="background-color:#2F3C41; color:#2F3C41">example</span>
+
+- color-primary-inverted-text: #FFFFFF <span style="background-color:#FFFFFF; color:#FFFFFF; border-color:black; border-style:solid;">example</span>
+
+- color-background: #EFEFEF <span style="background-color:#EFEFEF; color:#EFEFEF">example</span>
+
+- color-background-2: #FFFFFF <span style="background-color:#FFFFFF; color:#FFFFFF; border-color:black; border-style:solid;">example</span>
+
+- color-background-text: #1D1D1F <span style="background-color:#1D1D1F; color:#1D1D1F">example</span>
+
+- color-cta: #FF6B00 <span markdown="1" style="background-color:#FF6B00; color:#FF6B00">example</span>
 
 How to use this color schema:
 - color-primary: Is the primary color of our brand. It is used for important elements (e.g headlines)
