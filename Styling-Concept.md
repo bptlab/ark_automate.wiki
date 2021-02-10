@@ -50,24 +50,7 @@ Try to use only relative units (vw,vh,rem,%) to size elements and **not** absolu
 ## Corporate / Visual Identity
 
 ### Colors:
-color-primary: #00C2FF <span style="background-color:#00C2FF; color:#00C2FF">example</span>
 
-color-primary-inverted: #1C272B <span style="background-color:#1C272B; color:#1C272B">example</span>
-
-color-primary-inverted-2: #2F3C41 <span style="background-color:#2F3C41; color:#2F3C41">example</span>
-
-color-primary-inverted-text: #FFFFFF <span style="background-color:#FFFFFF; color:#FFFFFF; border-color:black; border-style:solid;">example</span>
-
-color-background: #EFEFEF <span style="background-color:#EFEFEF; color:#EFEFEF">example</span>
-
-color-background-2: #FFFFFF <span style="background-color:#FFFFFF; color:#FFFFFF; border-color:black; border-style:solid;">example</span>
-
-color-background-text: #1D1D1F <span style="background-color:#1D1D1F; color:#1D1D1F">example</span>
-
-color-cta: #FF6B00 
-<div style="background-color:#FF6B00; color:#FF6B00">
-example
-</div>
 ![](https://via.placeholder.com/15/f03c15/000000?text=+)
 
 
