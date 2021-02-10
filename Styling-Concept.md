@@ -52,7 +52,20 @@ Try to use only relative units (vw,vh,rem,%) to size elements and **not** absolu
 ### Colors:
 
 ![](https://via.placeholder.com/15/00C2FF/000000?text=+) color-primary: #00C2FF
+
 ![](https://via.placeholder.com/15/1C272B/000000?text=+) color-primary-inverted: #1C272B
+
+![](https://via.placeholder.com/15/2F3C41/000000?text=+) color-primary-inverted-2: #2F3C41
+
+![](https://via.placeholder.com/15/FFFFFF/000000?text=+) color-primary-inverted-text: #FFFFFF
+
+![](https://via.placeholder.com/15/EFEFEF/000000?text=+) color-background: #EFEFEF
+
+![](https://via.placeholder.com/15/FFFFFF/000000?text=+) color-background-2: #FFFFFF
+
+![](https://via.placeholder.com/15/1D1D1F/000000?text=+) color-background-text: #1D1D1F
+
+![](https://via.placeholder.com/15/FF6B00/000000?text=+) color-background-cta: #FF6B00
 
 
 
