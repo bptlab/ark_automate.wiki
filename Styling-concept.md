@@ -75,7 +75,7 @@ In the file we would include the style in the following way:
 
 ![](https://via.placeholder.com/15/1D1D1F/000000?text=+) color-background-text: #1D1D1F
 
-![](https://via.placeholder.com/15/FF6B00/000000?text=+) color-cta: #FF6B00
+![](https://via.placeholder.com/15/FF6B00/000000?text=+) color-background-cta: #FF6B00
 
 How to use this color schema:
 
