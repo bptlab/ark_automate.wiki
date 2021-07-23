@@ -4,7 +4,7 @@
 
 ## Preparation
 
-To follow this tutorial, you can either [set up a local instance](https://github.com/bptlab/ark_automate#installation--setup) of Ark, or use the provided test instance at https://ark[.dot]voelker[.dot]dev.
+To follow this tutorial, you can either [set up a local instance](https://github.com/bptlab/ark_automate#installation-using-docker) of Ark, or use the provided test instance at https://ark[.dot]voelker[.dot]dev.
 (This instance might be reset at any time and may contain information from previous users. Also, you can only model with the test instance, but not run bots.)
 
 If you use a local installation, go to http://localhost:3000/ to open the web interface of Ark.
@@ -12,11 +12,16 @@ If you use a local installation, go to http://localhost:3000/ to open the web in
 ## Part 1: Create a new bot
 
 At the start page, click the orange "Go to my Robots" button to open the overview page.
-Here, you can see all currently available bots.
+Here, you will later see all available bots, but for now the overview should be empty.
 
 1. Click on "Create new Robot". A new tile titled "New Robot" will appear in the list.
 1. Hover over the new tile and click the _edit_ button that appears right next to "New Robot" and give your new bot an expressive name and press _enter_ to save.
 1. Now, still while hovering over the tile, click the big _edit_ button located between the _play_ and _delete_ button. Now, the modeler interface should open.
+
+<details><summary>It should now look something like this:
+</summary><p>
+[[/images/Tutorial_Bot-Overview.png|Screenshot showing the bot overview with one bot.]]
+</p></details>
 
 ## Part 2: Model the new bot
 
