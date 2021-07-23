@@ -16,7 +16,7 @@ Here, you will later see all available bots, but for now the overview should be 
 
 1. Click on "Create new Robot". A new tile titled "New Robot" will appear in the list.
 1. Hover over the new tile and click the _edit_ button that appears right next to "New Robot" and give your new bot an expressive name and press _enter_ to save.
-    <details><summary>_It should now look something like this (click me):_</summary>
+    <details><summary><i>It should now look something like this (click me):</i></summary>
       <p>[[/images/Tutorial_Bot-Overview.png|Screenshot showing the bot overview with one bot.]]</p>
     </details>
 1. Now, still while hovering over the tile, click the big _edit_ button located between the _play_ and _delete_ button. Now, the modeler interface should open.
@@ -32,7 +32,7 @@ In this case, a BPMN-like modeler is provided.
 1. Now, the actual RPA functionality must be configured for this task. For this, click on the dropdown "Actions"→"Please select application" below the text field and choose "Browser.Selenium".
 1. As soon as the application to automate was selected, the lower dropdown "Please select task" becomes enabled. Click it and select "Open Chrome Browser".
 1. After the task to automate in the chosen application was selected, all available configuration parameters are displayed. For now, it is sufficient to enter a value for "url", such as `https://github.com/bptlab/ark_automate`.
-    <details><summary>_It should now look something like this (click me):_</summary>
+    <details><summary><i>It should now look something like this (click me):</i></summary>
       <p>[[/images/Tutorial_Bot-Modeler.png|Screenshot showing the BPMN bot modeler with one activity.]]</p>
     </details>
 1. Now, click on some empty space in the model and click on the "Save changes to cloud" button on the right hand side.
@@ -49,13 +49,12 @@ In this case, a BPMN-like modeler is provided.
 
 1. In the top navigation bar, click on "Overview". Here you can see all available bots again, including the one you created in part one.
 1. Hover over your bot and click on the _play_ button that appears. The "Robot Interaction Cockpit" will open.
-1. As we have configured the last task to have a value that must be specified at start, an input field for the filename of the screenshot task appears. Enter a path including filename to store the taken screenshot in.
-  > Make sure that you encode backslashs on windows by another backslash (see also screenshot below.)
-    <details><summary>_It should now look something like this (click me):_</summary>
+1. As we have configured the last task to have a value that must be specified at start, an input field for the filename of the screenshot task appears. Enter a path including filename to store the taken screenshot in. _Make sure that you code backslashes on windows with another backslash (see also screenshot below)._
+    <details><summary><i>It should now look something like this (click me):</i></summary>
       <p>[[/images/Tutorial_Bot-Cockpit-Configuration.png|Screenshot showing the configuration of a bot before execution.]]</p>
     </details>
 1. Now, click "Execute Robot". The cockpit will now show the progress of the tasks contained in the bot and signals as soon as all steps have been completed. You might briefly see a new instance of your browser popping up and opening the configured web page.
-    <details><summary>_It should now look something like this (click me):_</summary>
+    <details><summary><i>It should now look something like this (click me):</i></summary>
       <p>[[/images/Tutorial_Bot-Cockpit-Completed.png|Screenshot showing the configuration of a bot before execution.]]</p>
     </details>
 1. Check the filepath you have provided at the start of the robot!
